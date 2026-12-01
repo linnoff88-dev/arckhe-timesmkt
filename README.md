@@ -1,8 +1,8 @@
 ï»¿# Time de Agentes de Marketing
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -295,7 +295,7 @@ Threads: manual (sem API pêÂºblica)
 ## Estrutura do Projeto
 
 ```
-timesmkt/
+arckhe-timesmkt/
 ê¢âÅê¢ââ¬ê¢ââ¬ assets/                  # Imagens da marca (fotos de produto)
 ê¢âÅê¢ââ¬ê¢ââ¬ knowledge/               # Identidade, guidelines, briefing
 ê¢âÅê¢ââ¬ê¢ââ¬ skills/                  # DefiniêÂ§êÂµes dos 5 agentes + media-help
@@ -423,6 +423,6 @@ O pipeline roda os 5 agentes e salva tudo em `outputs/`.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
