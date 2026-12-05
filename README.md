@@ -98,7 +98,7 @@ Verificar quais estão ativos: `npm run media:status`
 
 ## Efeitos de Câmera nos Vídeos
 
-Movimentos aplicados sobre fotos de fundo simulando câmera carckhetográfica:
+Movimentos aplicados sobre fotos de fundo simulando câmera cinematográfica:
 
 | Efeito | Descrição | Uso automático |
 |---|---|---|
